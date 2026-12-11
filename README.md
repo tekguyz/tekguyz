@@ -1,70 +1,67 @@
-<div align="center">
-  <!-- Signature Stripe: Blue / Violet / Amber / Teal -->
-  <img src="https://img.shields.io/badge/-%233B6FE0?style=flat" width="20%" height="4" /><img src="https://img.shields.io/badge/-%237C6FE0?style=flat" width="20%" height="4" /><img src="https://img.shields.io/badge/-%23F2A93C?style=flat" width="20%" height="4" /><img src="https://img.shields.io/badge/-%232FA679?style=flat" width="20%" height="4" />
-</div>
+<a href="https://tekguyz.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-on-dark.svg">
+    <img src="assets/banner-on-light.svg" alt="TEKGUYZ. We build tech that actually works. South Florida, remote nationwide." width="100%">
+  </picture>
+</a>
 
-<div align="center">
+TEKGUYZ builds custom software systems, AI assistants, and automated workflows that solve real problems for small and medium businesses.
 
-  # TEKGUYZ
+Most businesses don't need more software. They need the right system, built correctly, by people who understand how they actually work. That's what we do.
 
-  ### Custom software for businesses that run on real work.
+<p>
+  <a href="https://tekguyz.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-site-on-dark.svg"><img src="assets/button-site-on-light.svg" alt="Visit tekguyz.com" height="44"></picture></a>
+  <a href="https://tekguyz.com/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-builds-on-dark.svg"><img src="assets/button-builds-on-light.svg" alt="Open the live builds" height="44"></picture></a>
+  <a href="https://cal.com/tekguyz/free-conversation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-book-on-dark.svg"><img src="assets/button-book-on-light.svg" alt="Book a free first conversation" height="44"></picture></a>
+</p>
 
-  Business systems · AI voice agents · Smart automation · Custom web apps
+## Open it yourself
 
-  <a href="https://tekguyz.com"><img src="https://img.shields.io/badge/tekguyz.com-111111?style=for-the-badge" alt="tekguyz.com" /></a>
-  <a href="mailto:hello@tekguyz.com"><img src="https://img.shields.io/badge/hello@tekguyz.com-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF&logoColor=111111" alt="Email us" /></a>
-</div>
+Every build below is running right now, on made-up data. Tap a name for the full story, or open the demo and try it.
 
-<br>
+<a href="https://tekguyz.com/solutions/smart-operations"><img src="assets/solution-smart-operations.svg" alt="Smart Operations" width="100%"></a>
 
-> **Most businesses don't need more software. They need the right system, built correctly, by people who understand how they work.**
+Your business makes data and tasks every hour. We build systems that handle them automatically.
 
----
+- **[Win-Back](https://tekguyz.com/work/win-back).** Bring back the customers who stopped calling. [Open the demo](https://win-back-customers.vercel.app)
+- **[AI Meeting Notes](https://tekguyz.com/work/ai-meeting-notes).** Get the notes, the takeaways, and the action items without sending a bot to the call. [Open the demo](https://squid-ink.vercel.app)
 
-## Don't read about it. Open it.
+<a href="https://tekguyz.com/solutions/ai-voice-agents"><img src="assets/solution-ai-voice-agents.svg" alt="AI Voice Agents" width="100%"></a>
 
-Every system below is running right now. Tap a name for the full story. Tap **Open it** for the live demo. No sign-up. No password.
+Your phones don't stop ringing because your doors are closed. We answer them.
 
-| | What it is | Try it |
-|---|---|---|
-| <img src="https://img.shields.io/badge/-AI_Voice_Agents-7C6FE0?style=flat-square" /> | **[AI Voice Receptionist](https://tekguyz.com/work/ai-voice-receptionist).** An AI Receptionist that answers, takes the details and books the visit. Talk to her in your browser. No phone number, no sign-in. | [Open it](https://ai-voice-receptionist-tekguyz.vercel.app) |
-| <img src="https://img.shields.io/badge/-Business_Systems-F2A93C?style=flat-square" /> | **[Lead & Pipeline CRM](https://tekguyz.com/work/tekguyz-crm).** Every lead from first enquiry to closed deal. The CRM we run TEKGUYZ on. | [Open it](https://tekguyz-crm.vercel.app) |
-| <img src="https://img.shields.io/badge/-Business_Systems-F2A93C?style=flat-square" /> | **[Field Photo Reports](https://tekguyz.com/work/field-photo-reports).** Installers send one Report from the job site with stamped photos. The office sees it live. English and Spanish. | [Open it](https://field-photo-reports.vercel.app) |
-| <img src="https://img.shields.io/badge/-Smart_Operations-3B6FE0?style=flat-square" /> | **[AI Meeting Notes](https://tekguyz.com/work/ai-meeting-notes).** Records from the browser, no bot in the call. Every takeaway links back to the transcript. | [Open it](https://squid-ink.vercel.app) |
-| <img src="https://img.shields.io/badge/-Custom_Web_Apps-2FA679?style=flat-square" /> | **[Private Meetup App](https://tekguyz.com/work/private-meetup-app).** A person checks every card. The address stays hidden until the host says yes. | [Open it](https://meet4weed.vercel.app) |
-| <img src="https://img.shields.io/badge/-Business_Systems-F2A93C?style=flat-square" /> | **[Team Performance & Customer Feedback](https://tekguyz.com/work/team-performance).** Phone logs credit the right person. Surveys know when to stop. | [Open it](https://advantage-teams.vercel.app/dashboard) |
+- **[Phone Receptionist](https://tekguyz.com/work/ai-voice-receptionist).** Answers the phone, writes down the job, and books the visit. [Open the demo](https://ai-voice-receptionist-tekguyz.vercel.app)
+- **[Missed Call Follow-Up](https://tekguyz.com/work/missed-call-follow-up).** Every missed call gets an answer, and every lead lands in the pipeline. [Open the demo](https://missed-call-follow-up.vercel.app)
+- **[No-Show Rescue](https://tekguyz.com/work/no-show-rescue).** Fewer empty chairs: a reminder before the visit, a new time after a no-show. [Open the demo](https://no-show-rescue.vercel.app)
 
----
+<a href="https://tekguyz.com/solutions/business-systems"><img src="assets/solution-business-systems.svg" alt="Business Systems" width="100%"></a>
 
-## What we build
+Everything your clients and team need, in one private place instead of five.
 
-| <img src="https://img.shields.io/badge/-Smart_Operations-3B6FE0?style=for-the-badge" /> | <img src="https://img.shields.io/badge/-AI_Voice_Agents-7C6FE0?style=for-the-badge" /> |
-|---|---|
-| The heavy lifting, done automatically. Sorting files, answering questions, moving data. | Every call answered like your best employee would, day or night. |
-| Custom AI assistants · Automated data sorting · Workflow automation · Real-time alerts | Conversational voice AI · Lead capture · Live scheduling · Instant CRM sync |
+- **[Quote to Paid](https://tekguyz.com/work/quote-to-paid).** No quote or invoice goes quiet. Persistent, never pushy. [Open the demo](https://quotetopaid.vercel.app)
+- **[Team Performance](https://tekguyz.com/work/team-performance).** Phone logs that credit the right person, and surveys that know when to stop. [Open the demo](https://team-performance-demo.vercel.app)
 
-| <img src="https://img.shields.io/badge/-Business_Systems-F2A93C?style=for-the-badge" /> | <img src="https://img.shields.io/badge/-Custom_Web_Apps-2FA679?style=for-the-badge" /> |
-|---|---|
-| One private place for your clients and team instead of five tools. | If you can describe the workflow, we can build the tool that runs it. |
-| Client & team logins · Document portals · Automated invoicing · Tool integrations | Online ordering · Headless e-commerce · Scheduling portals · Client dashboards |
+<a href="https://tekguyz.com/solutions/custom-web-apps"><img src="assets/solution-custom-web-apps.svg" alt="Custom Web Apps" width="100%"></a>
 
----
+If you can describe the workflow, we can build the tool that runs it.
 
-## Built with
+- **[Field Reports](https://tekguyz.com/work/field-photo-reports).** One Report from the job site, with the proof printed on every photo. [Open the demo](https://field-photo-reports.vercel.app)
+- **[Book Your Visit](https://tekguyz.com/work/book-your-visit).** Customers pick a time themselves. [Open the demo](https://bookyourvisit.vercel.app)
+- **[Cart Reminders](https://tekguyz.com/work/cart-reminders).** The shopper left. The cart came back. [Open the demo](https://cart-reminders.vercel.app)
+- **[Coffee Brand & Shop](https://tekguyz.com/work/coffee-brand-shop).** A coffee brand built to sell: buy a bag, subscribe, or build a bundle. [Open the demo](https://coquimba-coffee.vercel.app)
 
-<img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=FFFFFF" alt="Next.js" /> <img src="https://img.shields.io/badge/React-FFFFFF?style=for-the-badge&logo=react&logoColor=111111" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind_CSS-FFFFFF?style=for-the-badge&logo=tailwind-css&logoColor=111111" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=FFFFFF" alt="Supabase" /> <img src="https://img.shields.io/badge/Vercel-FFFFFF?style=for-the-badge&logo=vercel&logoColor=111111" alt="Vercel" />
+## How we work
 
----
+1. **Discovery.** We learn the business first: the workflow, the pain points, what success looks like. Remote, or on site.
+2. **Blueprint.** We map what gets built and why, what it costs and how long it takes, in plain language.
+3. **Build.** Regular check-ins. You see it working before it is done.
+4. **Launch & Support.** We don't disappear after go-live.
 
-<div align="center">
-
-### 📫 Tell us what you're trying to fix.
+## Tell us what you're trying to fix
 
 No jargon. No sales pressure.
 
-**hello@tekguyz.com** · South Florida, remote nationwide · Mon–Fri, 9–5
+**[hello@tekguyz.com](mailto:hello@tekguyz.com)** or [book a free first conversation](https://cal.com/tekguyz/free-conversation).<br>
+South Florida, remote nationwide. Monday to Friday, 9 AM to 5 PM.
 
-<!-- Signature Stripe: Blue / Violet / Amber / Teal -->
-  <img src="https://img.shields.io/badge/-%233B6FE0?style=flat" width="20%" height="4" /><img src="https://img.shields.io/badge/-%237C6FE0?style=flat" width="20%" height="4" /><img src="https://img.shields.io/badge/-%23F2A93C?style=flat" width="20%" height="4" /><img src="https://img.shields.io/badge/-%232FA679?style=flat" width="20%" height="4" />
-
-</div>
+<sub>Built with Next.js, React, TypeScript, Tailwind CSS, Supabase and Vercel.</sub>
