@@ -65,13 +65,13 @@ function banner(ground) {
 
 // One flat field per Solution, in its own color, name in ink.
 function field(name, color) {
-  const W = 880, H = 88;
-  const len = Math.round(name.length * 19.5);
+  const W = 880, H = 72;
+  const len = Math.round(name.length * 17.2);
   return `
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t">
   <title id="t">${esc(name)}</title>
   <rect width="${W}" height="${H}" fill="${color}"/>
-  <text x="32" y="57" font-family="${FONT}" font-size="34" font-weight="700" fill="${C.ink}" textLength="${len}" lengthAdjust="spacing">${esc(name)}</text>
+  <text x="28" y="47" font-family="${FONT}" font-size="30" font-weight="700" fill="${C.ink}" textLength="${len}" lengthAdjust="spacing">${esc(name)}</text>
 </svg>`;
 }
 
@@ -96,7 +96,11 @@ for (const [slug, name, color] of [
   ['ai-voice-agents', 'AI Voice Agents', C.violet],
   ['business-systems', 'Business Systems', C.amber],
   ['custom-web-apps', 'Custom Web Apps', C.teal],
-]) write(`solution-${slug}.svg`, field(name, color));
+]) {
+  write(`solution-${slug}.svg`, field(name, color));
+  // A small dot in the Solution's color, to tag each build in the list.
+  write(`dot-${slug}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-labelledby="t"><title id="t">${esc(name)}</title><circle cx="12" cy="12" r="10" fill="${color}"/></svg>`);
+}
 for (const [slug, label] of [
   ['site', 'Visit tekguyz.com'],
   ['builds', 'Open the live builds'],

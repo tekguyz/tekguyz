@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="88" viewBox="0 0 880 88" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="72" viewBox="0 0 880 72" role="img" aria-labelledby="t">
   <title id="t">Custom Web Apps</title>
-  <rect width="880" height="88" fill="#2FA679"/>
-  <text x="32" y="57" font-family="Geist, Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#111111" textLength="293" lengthAdjust="spacing">Custom Web Apps</text>
+  <rect width="880" height="72" fill="#2FA679"/>
+  <text x="28" y="47" font-family="Geist, Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#111111" textLength="258" lengthAdjust="spacing">Custom Web Apps</text>
 </svg>
