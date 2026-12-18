@@ -7,50 +7,51 @@
 
 TEKGUYZ builds custom software systems, AI assistants, and automated workflows that solve real problems for small and medium businesses.
 
-Most businesses don't need more software. They need the right system, built correctly, by people who understand how they actually work. That's what we do.
+Most businesses don't need more software. They need the right system, built correctly, by people who actually understand how they work. That's what we do.
 
 <p>
-  <a href="https://tekguyz.com/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-builds-on-dark.svg"><img src="assets/button-builds-on-light.svg" alt="Open the live builds" height="44"></picture></a>
-  <a href="https://cal.com/tekguyz/free-conversation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-book-on-dark.svg"><img src="assets/button-book-on-light.svg" alt="Book a free first conversation" height="44"></picture></a>
+  <a href="https://tekguyz.com/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-work-on-dark.svg"><img src="assets/button-work-on-light.svg" alt="See our work" height="44"></picture></a>
+  <a href="https://cal.com/tekguyz/free-conversation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-book-on-dark.svg"><img src="assets/button-book-on-light.svg" alt="Book a chat" height="44"></picture></a>
   <a href="https://tekguyz.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-site-on-dark.svg"><img src="assets/button-site-on-light.svg" alt="Visit tekguyz.com" height="44"></picture></a>
 </p>
 
-## Everything here is running right now
+## Live builds
 
-Open any one yourself. Each demo runs on made-up data. Tap a name for the full story. The colored dot shows which Solution it belongs to.
+Every build here is running on sample data, so you can try it without risk. Tap a name for how it works. The colored dot shows which problem it fixes.
 
-- <img src="assets/dot-smart-operations.svg" alt="Smart Operations" width="12" height="12"> **[Win-Back](https://tekguyz.com/work/win-back)**. Bring back the customers who stopped calling. [Open the demo](https://win-back-customers.vercel.app)
-- <img src="assets/dot-ai-voice-agents.svg" alt="AI Voice Agents" width="12" height="12"> **[Phone Receptionist](https://tekguyz.com/work/ai-voice-receptionist)**. Answers the phone, writes down the job, and books the visit. [Open the demo](https://ai-voice-receptionist-tekguyz.vercel.app)
-- <img src="assets/dot-business-systems.svg" alt="Business Systems" width="12" height="12"> **[Quote to Paid](https://tekguyz.com/work/quote-to-paid)**. No quote or invoice goes quiet. Persistent, never pushy. [Open the demo](https://quotetopaid.vercel.app)
-- <img src="assets/dot-custom-web-apps.svg" alt="Custom Web Apps" width="12" height="12"> **[Cart Reminders](https://tekguyz.com/work/cart-reminders)**. The shopper left. The cart came back. [Open the demo](https://cart-reminders.vercel.app)
-- <img src="assets/dot-custom-web-apps.svg" alt="Custom Web Apps" width="12" height="12"> **[Coffee Brand & Shop](https://tekguyz.com/work/coffee-brand-shop)**. A coffee brand built to sell: buy a bag, subscribe, or build a bundle. [Open the demo](https://coquimba-coffee.vercel.app)
-- <img src="assets/dot-custom-web-apps.svg" alt="Custom Web Apps" width="12" height="12"> **[Field Reports](https://tekguyz.com/work/field-photo-reports)**. One Report from the job site, with the proof printed on every photo. [Open the demo](https://field-photo-reports.vercel.app)
+### Try these first
+
+- <img src="assets/dot-calls.svg" alt="Never Miss a Call" width="12" height="12"> **[AI Voice Receptionist](https://tekguyz.com/work/ai-voice-receptionist)**. Answers a call and holds a real conversation, day or night, and books the visit during the call. [Try it live](https://ai-voice-receptionist-tekguyz.vercel.app)
+- <img src="assets/dot-cal.svg" alt="Fill Your Calendar" width="12" height="12"> **[No-Show Rescue](https://tekguyz.com/work/no-show-rescue)**. A reminder before the visit, a new time offered after a no-show, and the open slot filled from a waitlist. [Try it live](https://no-show-rescue.vercel.app)
+- <img src="assets/dot-paid.svg" alt="Get Paid Faster" width="12" height="12"> **[Quote to Paid](https://tekguyz.com/work/quote-to-paid)**. No quote and no invoice is left to go quiet. Each one is followed up until it is answered or paid. [Try it live](https://quotetopaid.vercel.app)
+- <img src="assets/dot-jobs.svg" alt="See Every Job" width="12" height="12"> **[Field Photo Reports](https://tekguyz.com/work/field-photo-reports)**. Crews send one report from the job, with stamped photos and a sign-off; the office sees it live. [Try it live](https://field-photo-reports.vercel.app)
 
 ### More builds
 
-- <img src="assets/dot-custom-web-apps.svg" alt="Custom Web Apps" width="12" height="12"> **[Book Your Visit](https://tekguyz.com/work/book-your-visit)**. Customers pick a time themselves. [Open the demo](https://bookyourvisit.vercel.app)
-- <img src="assets/dot-ai-voice-agents.svg" alt="AI Voice Agents" width="12" height="12"> **[No-Show Rescue](https://tekguyz.com/work/no-show-rescue)**. Fewer empty chairs: a reminder before the visit, a new time after a no-show. [Open the demo](https://no-show-rescue.vercel.app)
-- <img src="assets/dot-ai-voice-agents.svg" alt="AI Voice Agents" width="12" height="12"> **[Missed Call Follow-Up](https://tekguyz.com/work/missed-call-follow-up)**. Every missed call gets an answer, and every lead lands in the pipeline. [Open the demo](https://missed-call-follow-up.vercel.app)
-- <img src="assets/dot-business-systems.svg" alt="Business Systems" width="12" height="12"> **[Team Performance](https://tekguyz.com/work/team-performance)**. Phone logs that credit the right person, and surveys that know when to stop. [Open the demo](https://team-performance-demo.vercel.app)
-- <img src="assets/dot-smart-operations.svg" alt="Smart Operations" width="12" height="12"> **[AI Meeting Notes](https://tekguyz.com/work/ai-meeting-notes)**. Get the notes, the takeaways, and the action items without sending a bot to the call. [Open the demo](https://squid-ink.vercel.app)
+- <img src="assets/dot-calls.svg" alt="Never Miss a Call" width="12" height="12"> **[Missed Call Follow-Up](https://tekguyz.com/work/missed-call-follow-up)**. When a call is missed, the caller hears back by text, email or voice, and the lead lands on the owner's board. [Try it live](https://missed-call-follow-up.vercel.app)
+- <img src="assets/dot-cal.svg" alt="Fill Your Calendar" width="12" height="12"> **[Book Your Visit](https://tekguyz.com/work/book-your-visit)**. Customers pick a service and an open time themselves, and book, move or cancel without a call. [Try it live](https://bookyourvisit.vercel.app)
+- <img src="assets/dot-cal.svg" alt="Fill Your Calendar" width="12" height="12"> **[Win-Back](https://tekguyz.com/work/win-back)**. Finds the past customers who stopped coming back and drafts a message to each for the owner to approve. [Try it live](https://win-back-customers.vercel.app)
+- <img src="assets/dot-paid.svg" alt="Get Paid Faster" width="12" height="12"> **[Cart Reminders](https://tekguyz.com/work/cart-reminders)**. Spots carts left before checkout, reminds the shopper, and shows the store its own numbers on it. [Try it live](https://cart-reminders.vercel.app)
+- <img src="assets/dot-jobs.svg" alt="See Every Job" width="12" height="12"> **[Team Performance](https://tekguyz.com/work/team-performance)**. Credits every desk-phone call to the right person, and sends a short survey after a call only when asking is worth it. [Try it live](https://team-performance-demo.vercel.app)
+- <img src="assets/dot-jobs.svg" alt="See Every Job" width="12" height="12"> **[AI Meeting Notes](https://tekguyz.com/work/ai-meeting-notes)**. Records a meeting and writes the notes, with no bot in the call. [Try it live](https://squid-ink.vercel.app)
 
-## What we build
+## What we fix
 
-<a href="https://tekguyz.com/solutions/smart-operations"><img src="assets/solution-smart-operations.svg" alt="Smart Operations" width="100%"></a>
+<a href="https://tekguyz.com/solutions/missed-call-answering"><img src="assets/problem-calls.svg" alt="Never Miss a Call" width="100%"></a>
 
-Data and tasks pile up every hour. We build systems that handle them.
+When you can't pick up, an AI receptionist answers, or the caller hears back by text, email or voice.
 
-<a href="https://tekguyz.com/solutions/ai-voice-agents"><img src="assets/solution-ai-voice-agents.svg" alt="AI Voice Agents" width="100%"></a>
+<a href="https://tekguyz.com/solutions/booking-and-reminders"><img src="assets/problem-cal.svg" alt="Fill Your Calendar" width="100%"></a>
 
-Your phones keep ringing after you close. We answer every call.
+Customers book a time themselves, get a reminder before the visit, and past customers hear from you again.
 
-<a href="https://tekguyz.com/solutions/business-systems"><img src="assets/solution-business-systems.svg" alt="Business Systems" width="100%"></a>
+<a href="https://tekguyz.com/solutions/quote-and-invoice-follow-up"><img src="assets/problem-paid.svg" alt="Get Paid Faster" width="100%"></a>
 
-Everything your clients and team need, in one private place, not five.
+Every quote and unpaid invoice is followed up, politely, until it is answered or paid.
 
-<a href="https://tekguyz.com/solutions/custom-web-apps"><img src="assets/solution-custom-web-apps.svg" alt="Custom Web Apps" width="100%"></a>
+<a href="https://tekguyz.com/solutions/field-job-reports"><img src="assets/problem-jobs.svg" alt="See Every Job" width="100%"></a>
 
-Describe the workflow out loud, and we build the tool that runs it.
+Your crew sends one report from the job, with photos and a sign-off, and the office sees it live.
 
 ## How we work
 
@@ -59,11 +60,15 @@ Describe the workflow out loud, and we build the tool that runs it.
 3. **Build.** Regular check-ins. You see it working before it is done.
 4. **Launch & Support.** We don't disappear after go-live.
 
-## Tell us what you're trying to fix
+## Let's fix it
 
 No jargon. No sales pressure.
 
-**[hello@tekguyz.com](mailto:hello@tekguyz.com)** or [book a free first conversation](https://cal.com/tekguyz/free-conversation).<br>
-South Florida, remote nationwide. Monday to Friday, 9 AM to 5 PM.
+**[hello@tekguyz.com](mailto:hello@tekguyz.com)** or [book a chat](https://cal.com/tekguyz/free-conversation).<br>
+South Florida, remote nationwide. Monday–Friday, 9:00 AM–5:00 PM.
 
 <sub>Built with Next.js, React, TypeScript, Tailwind CSS, Supabase and Vercel.</sub>
+
+---
+
+<p align="center"><sub>Built by <a href="https://tekguyz.com">TEKGUYZ</a></sub></p>
