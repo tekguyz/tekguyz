@@ -12,6 +12,7 @@ const C = {
   ink: '#111418',
   ink2: '#4a515b',
   band2: '#a9b0b9',
+  bandLine: '#2b3139',
   calls: '#f35b32',
   cal: '#ffc93d',
   paid: '#2fd59a',
@@ -41,16 +42,16 @@ function stripe(y, w, h) {
     .join('\n    ');
 }
 
-// Header banner. Always contrasts with the GitHub theme it sits on.
-function banner(ground) {
-  const onInk = ground === 'ink';
-  const bg = onInk ? C.ink : C.ground;
-  const fg = onInk ? C.ground : C.ink;
-  const soft = onInk ? C.band2 : C.ink2;
-  const wordmark = onInk ? WORD_ON_DARK : WORD_ON_LIGHT;
+// Header banner. Always dark ink (#111418) to match the brand's dark covers.
+// On dark GitHub themes, add a subtle hairline border so it separates from the page.
+function banner(theme) {
+  const onDarkPage = theme === 'dark';
   const W = 1280;
   const H = 360;
-  const clipId = `clip-${ground}`;
+  const clipId = `clip-${theme}`;
+  const border = onDarkPage
+    ? `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="13.5" fill="none" stroke="${C.bandLine}"/>`
+    : '';
   // Wordmark viewBox is 752x124; scale 0.92 gives ~692x114.
   return `
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t">
@@ -61,12 +62,13 @@ function banner(ground) {
     </clipPath>
   </defs>
   <g clip-path="url(#${clipId})">
-    <rect width="${W}" height="${H}" fill="${bg}"/>
-    <g transform="translate(68 62) scale(0.92)">${wordmark}</g>
-    <text x="80" y="240" font-family="${FONT}" font-size="40" font-weight="700" letter-spacing="-0.8" fill="${fg}">We build tech that actually works.</text>
-    <text x="80" y="288" font-family="${FONT}" font-size="24" font-weight="400" fill="${soft}">South Florida, remote nationwide</text>
+    <rect width="${W}" height="${H}" fill="${C.ink}"/>
+    <g transform="translate(68 62) scale(0.92)">${WORD_ON_DARK}</g>
+    <text x="80" y="240" font-family="${FONT}" font-size="40" font-weight="700" letter-spacing="-0.8" fill="${C.ground}">We build tech that actually works.</text>
+    <text x="80" y="288" font-family="${FONT}" font-size="24" font-weight="400" fill="${C.band2}">South Florida, remote nationwide</text>
     ${stripe(H - 12, W, 12)}
   </g>
+  ${border}
 </svg>`;
 }
 
@@ -96,8 +98,8 @@ function button(label, ground) {
 </svg>`;
 }
 
-write('banner-on-light.svg', banner('ink'));
-write('banner-on-dark.svg', banner('ground'));
+write('banner-on-light.svg', banner('light'));
+write('banner-on-dark.svg', banner('dark'));
 
 for (const [slug, name, color] of [
   ['calls', 'Never Miss a Call', C.calls],
@@ -106,7 +108,7 @@ for (const [slug, name, color] of [
   ['jobs', 'See Every Job', C.jobs],
 ]) {
   write(`problem-${slug}.svg`, problemField(name, color));
-  write(`dot-${slug}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-labelledby="t"><title id="t">${esc(name)}</title><circle cx="12" cy="12" r="10" fill="${color}"/></svg>`);
+  write(`dot-${slug}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-labelledby="t"><title id="t">${esc(name)}</title><circle cx="12" cy="12" r="8" fill="${color}"/></svg>`);
 }
 
 for (const [slug, label] of [
